@@ -7,7 +7,7 @@ All descriptions of the words are related to the RIPE Atlas.
 
 ***
 
-## Syllabus → RIPE Related
+## Dictionary
 |        Word | Meaning |
 |    :----:   |          ---: |
 | AS| Stands for _Autonomous System_, which is a group of IP networks run by one or more network operators with a single, clearly defined routing policy.| 

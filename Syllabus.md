@@ -7,21 +7,10 @@ All descriptions of the words are related to the RIPE Atlas.
 
 ***
 
-
-
-
-| Word | Description | Example     |
-| :---        |    :----:   |          ---: |
-| AS| Stands for _Autonomous System_, which is a group of IP networks run by one or more network operators with a single, clearly defined routing policy.  | AS123, AS123.456, AS12345678 or just 123      |
-| ASN| Stands for Autonomous System Number, | AS123, AS123.456, AS12345678 or just 123      |
-
-
-
-
-
 ## Syllabus → RIPE Related
 |        Word | Meaning |
 |    :----:   |          ---: |
+| AS| Stands for _Autonomous System_, which is a group of IP networks run by one or more network operators with a single, clearly defined routing policy.| 
 | ASN | Autonomous System Number, examples: AS123, AS123.456, AS12345678 or just 123    |
 | Anchor | Here's this   |
 | Anchoring | Here's this   |

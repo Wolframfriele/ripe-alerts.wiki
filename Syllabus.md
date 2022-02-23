@@ -19,12 +19,15 @@ All descriptions of the words are related to the RIPE Atlas.
 |   Country code (ISO)    |                                                                                                                                         Here's this |
 |           DNS           |                                                                                                                                         Here's this |
 | Destination Option Size |                                                                                                                                         Here's this |
+|       Domain name       |                                                                                                         A website address. Examples: www.google.com |
 |     Extended Timing     |                                                                                                                                         Here's this |
 |        First Hop        |                                                                                                                                         Here's this |
 |       Geolocation       |                                                                                                                                         Here's this |
 |          HTTP           |                                                                                                                                         Here's this |
 |          HTTPS          |                                                                                                                                         Here's this |
 |          Hops           |                                                                                                                                         Here's this |
+|        Hostname         |                                                               A freely selectable name for a device on a network. Examples: KarenPC, www.google.com |
+|       IP Address        |                   An Internet Protocol address that identifies a device on the internet or a local network. Examples: 192.168.178.1, 82.217.118.190 |
 |        IP prefix        |                                                                                                                                         Here's this |
 |          IPv4           |                                                                                                                                         Here's this |
 |          IPv6           |                                                                                                                                         Here's this |
@@ -38,7 +41,7 @@ All descriptions of the words are related to the RIPE Atlas.
 |          Ping           |                                                                                                                                         Here's this |
 |          Probe          |                                                                                                                                         Here's this |
 |           RTT           |                                                                                                                                         Here's this |
-|   Resolved IP Addres    |                                                                                                                                         Here's this |
+|   Resolved IP Address   |                                                                                                                                         Here's this |
 |      Response Time      |                                                                                                                                         Here's this |
 |           SSL           |                                                                                                                                         Here's this |
 |           TTL           |                                                                                                                                         Here's this |
@@ -46,10 +49,12 @@ All descriptions of the words are related to the RIPE Atlas.
 |         Target          |                                                                                                                                         Here's this |
 |       Traceroute        |                                                                                                                                         Here's this |
 |           UTC           |                                                                                                                                         Here's this |
-|       User Agent        |                                                                                                                                         Here's this |
+|       User Agent        |                         Software that retrieves, renders and facilitates end user interaction with web content. Examples: Mozilla/5.0, Safari/605.1 |
 |          Whois          |                                                                                                                                         Here's this |
-
-
 ## Resources
 [What is an AS Number?](https://www.ripe.net/manage-ips-and-asns/as-numbers#:~:text=An%20Autonomous%20System%20(AS)%20is,Autonomous%20System%20Number%20(ASN).)
+[What is a hostname?](https://www.ionos.com/digitalguide/hosting/technical-matters/hostname/)
+[What is a domain name?](https://www.ovhcloud.com/en/domains/domain-name-definition/)
+[What is an IP Address?](https://www.kaspersky.com/resource-center/definitions/what-is-an-ip-address)
+[Definition of User Agent](https://www.w3.org/WAI/UA/work/wiki/Definition_of_User_Agent)
 [How Traceroute Works by Computerphile](https://youtu.be/75yKT3OuE44)

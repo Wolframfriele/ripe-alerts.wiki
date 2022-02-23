@@ -2,14 +2,22 @@
 When I joined the RIPE project, I immediately became confused with their terminology. 
 So for future users, I created this syllabus. 
 
+## Disclaimer
+All descriptions of the words are related to the RIPE Atlas.
+
 ***
-<div align="center">
+
+
+
 
 | Word | Description | Example     |
 | :---        |    :----:   |          ---: |
-| ASN| Autonomous System Number | AS123, AS123.456, AS12345678 or just 123      |
+| AS| Stands for _Autonomous System_, which is a group of IP networks run by one or more network operators with a single, clearly defined routing policy.  | AS123, AS123.456, AS12345678 or just 123      |
+| ASN| Stands for Autonomous System Number, | AS123, AS123.456, AS12345678 or just 123      |
 
-</div>
+
+
+
 
 ## Syllabus → RIPE Related
 |        Word | Meaning |

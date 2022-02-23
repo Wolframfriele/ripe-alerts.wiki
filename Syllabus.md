@@ -3,7 +3,7 @@ When I joined the RIPE project, I immediately became confused with their termino
 So for future users, I created this syllabus. 
 
 ***
-
+## Syllabus
 | Syntax      | Word | Description   |
 | :---        |    :----:   |          ---: |
 | Header      | Title       | Here's this   |

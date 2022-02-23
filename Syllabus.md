@@ -3,10 +3,13 @@ When I joined the RIPE project, I immediately became confused with their termino
 So for future users, I created this syllabus. 
 
 ***
+<div align="center">
+
 | Word | Description | Example     |
 | :---        |    :----:   |          ---: |
 | ASN| Autonomous System Number | AS123, AS123.456, AS12345678 or just 123      |
 
+</div>
 
 ## Syllabus → RIPE Related
 |        Word | Meaning |

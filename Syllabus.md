@@ -3,7 +3,7 @@ When I joined the RIPE project, I immediately became confused with their termino
 So for future users, I created this syllabus. 
 
 ## Disclaimer
-All descriptions of the words are related to the RIPE Atlas 22.
+All descriptions of the words are related to the RIPE Atlas.
 
 ***
 
@@ -11,8 +11,8 @@ All descriptions of the words are related to the RIPE Atlas 22.
 |          Word           |                                                                                                                                             Meaning |
 |:-----------------------:|----------------------------------------------------------------------------------------------------------------------------------------------------:|
 |           AS            | Stands for _Autonomous System_, which is a group of IP networks run by one or more network operators with a single, clearly defined routing policy. | 
-|           ASN           |                                                                        Autonomous System Number, examples: AS123, AS123.456, AS12345678 or just 123 |
-|         Anchor          |                                                                                                                                         Here's this |
+|           ASN           |       Stands for _Autonomous System Number_, which is used for identifying an Autonomous System. Examples: AS123, AS123.456, AS12345678 or just 123 |
+|         Anchor          |                                                                                                                                              aasdsa |
 |        Anchoring        |                                                                                                                                         Here's this |
 |      Architecture       |                                                                                                                                         Here's this |
 |           BGP           |                                                                                                                                         Here's this |
@@ -51,4 +51,5 @@ All descriptions of the words are related to the RIPE Atlas 22.
 
 
 ## Resources
+[What is an AS Number?](https://www.ripe.net/manage-ips-and-asns/as-numbers#:~:text=An%20Autonomous%20System%20(AS)%20is,Autonomous%20System%20Number%20(ASN).)
 [How Traceroute Works by Computerphile](https://youtu.be/75yKT3OuE44)

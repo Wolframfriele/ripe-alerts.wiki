@@ -48,9 +48,9 @@ All descriptions of the words are related to the RIPE Atlas.
 |          Tags           |                                                                                                                                                                                                                                                                                         Here's this |
 |         Target          |                                                                                                                                                                                                                                                                                         Here's this |
 |       Traceroute        |                                                                                                                                                                                                                                                                                         Here's this |
-|           UTC           |                                                                                                                                                                                                                                                                                         Here's this |
+|           UTC           |                                                                                                                                                                                                                  Stands for _Coordinated Universal Time_, it's used as the worldwide time standard. |
 |       User Agent        |                                                                                                                                                                     The software that retrieves, renders and facilitates end user interaction with web content. Examples: Mozilla/5.0, Safari/605.1 |
-|          Whois          |                                                                                                                                                                                                                                      TODO remove auto generated links, and ISO link at Country code |
+|          Whois          |                                                                                                                                                                                                 Whois is a query and response protocol that is used to identify the ownership of a specific domain. |
 ## Resources
 * [What is an AS Number?](https://www.ripe.net/manage-ips-and-asns/as-numbers#:~:text=An%20Autonomous%20System%20(AS)%20is,Autonomous%20System%20Number%20(ASN).)
 * [What is a hostname?](https://www.ionos.com/digitalguide/hosting/technical-matters/hostname/)
@@ -67,3 +67,7 @@ All descriptions of the words are related to the RIPE Atlas.
 * [How Traceroute Works by Computerphile](https://youtu.be/75yKT3OuE44)
 * [What is DNS? - DNS Made Easy](https://dnsmadeeasy.com/support/what-is-dns)
 * [What is DNS? - Amazon Web Services](https://aws.amazon.com/route53/what-is-dns/)
+* [What is UTC? - Worldtimerserver.com](https://www.worldtimeserver.com/learn/what-is-utc/)
+* [What is UTC? - Space.com](https://www.space.com/what-is-utc.html)
+* [What is Whois? - Domaintools.com](https://www.domaintools.com/support/what-is-whois-information-and-why-is-it-valuable)
+* [What is Whois? - ssl247.co.uk](https://www.ssl247.co.uk/kb/domain-name-management/about/what-is-whois)

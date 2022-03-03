@@ -3,7 +3,7 @@ When I joined the RIPE project, I immediately became confused with their termino
 So for future users, I created this syllabus. 
 
 ## Disclaimer
-All descriptions of the words are related to the RIPE Atlas.
+Some descriptions of the words are related to the RIPE Atlas.
 
 ***
 
@@ -37,7 +37,7 @@ All descriptions of the words are related to the RIPE Atlas.
 |       Measurement       |                                                                                                                                                                                                                                           A collection of multiple data-measurements of one target. |
 |         Method          |                                                                                                                                                      Refers to the HTTP request method, which is used to indicate the desired action to be performed for a given resource. Examples: GET, POST, PUT |
 |           NTP           |                                                                                                                                                                                                                                                                                         Here's this |
-|         Packet          |                                                                                                                                                                                                                                                                                         Here's this |
+|         Packet          |                                                                                                                                A unit of data traveling within the internet or packet-switched network from its source to its destination. A typical packet contains a header, payload and trailer. |
 |          Path           |                                                                                                                                                                                                                                                                                         Here's this |
 |          Ping           |                                                                                                                                                                                                                                                                                         Here's this |
 |          Probe          |                                                                                                                                                             A small hardware device that actively measures Internet connectivity through ping, traceroute, DNS, SSL/TLS, NTP and HTTP measurements. |
@@ -92,3 +92,4 @@ All descriptions of the words are related to the RIPE Atlas.
 * [Why is HTTP not secure? - Cloudflare.com](https://www.cloudflare.com/learning/ssl/why-is-http-not-secure/)
 * [What is SSL? - Cloudflare.com](https://www.cloudflare.com/learning/ssl/what-is-ssl/)
 * [What is Transport Layer Security (TLS)? - Cloudflare.com](https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/)
+* [TLS Basics - Internetsociety.org](https://www.internetsociety.org/deploy360/tls/basics/)

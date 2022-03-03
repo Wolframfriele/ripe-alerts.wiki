@@ -39,7 +39,7 @@ Some descriptions of the words are related to the RIPE Atlas.
 |           NTP           |                                                                                                                                                                                                                                                                                         Here's this |
 |         Packet          |                                                                                                                                A unit of data traveling within the internet or packet-switched network from its source to its destination. A typical packet contains a header, payload and trailer. |
 |          Path           |                                                                                                                                                                                                                                                                                         Here's this |
-|          Ping           |                                                                                                                                                                                                                                                                                         Here's this |
+|          Ping           |                                                                                                                                                                                       `ping` is a network diagnostic command. It acts as a test to see if a IP address or domain name is reachable. |
 |          Probe          |                                                                                                                                                             A small hardware device that actively measures Internet connectivity through ping, traceroute, DNS, SSL/TLS, NTP and HTTP measurements. |
 |           RTT           |                                                                                                                                                                                                                                                                                         Here's this |
 |   Resolved IP Address   |                                                                                                                                                                                                                                                                                         Here's this |
@@ -93,3 +93,8 @@ Some descriptions of the words are related to the RIPE Atlas.
 * [What is SSL? - Cloudflare.com](https://www.cloudflare.com/learning/ssl/what-is-ssl/)
 * [What is Transport Layer Security (TLS)? - Cloudflare.com](https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/)
 * [TLS Basics - Internetsociety.org](https://www.internetsociety.org/deploy360/tls/basics/)
+* [What Is a Network Packet? - Liveaction.com](https://www.liveaction.com/resources/blog/network-packet/)
+* [Packet Definition - Techterms.com](https://techterms.com/definition/packet)
+* [What is a packet? - HowStuffWorks.com](https://computer.howstuffworks.com/question525.htm)
+* [IT Explained: Ping - Paessler.com](https://www.paessler.com/it-explained/ping)
+* [Ping - Techterms.com](https://techterms.com/definition/ping)

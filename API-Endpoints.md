@@ -1,3 +1,5 @@
-Example: https://github.com/smcbride1/collaborative-workspace-backend/wiki/Boards
+### THIS PAGE IS STILL IN CONSTRUCTION 
 
-Guide: https://stephenmcbride.medium.com/how-i-use-githubs-wiki-feature-for-api-documentation-996a6407d270
+<!---Example: https://github.com/smcbride1/collaborative-workspace-backend/wiki/Boards
+
+<!---Guide: https://stephenmcbride.medium.com/how-i-use-githubs-wiki-feature-for-api-documentation-996a6407d270

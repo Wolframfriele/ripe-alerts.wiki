@@ -1,16 +1,19 @@
 ## Intro
-Our project consist of multiple technologies: 
+It's important to stay consistent in order to prevent unstructured and hard-to-maintain code.
+This means adding the right files to the right folder!
+For a quickstart, read the project guide below!
 
-|      Folder      | Framework |
-|:----------------:|----------:|
-|     'backend'      |    Django |
-| anomalydetection |    Django |
-|     frontend     |    Vue.js |
+Our project consist of three important folders. 
 
-* backend Django
-* anomaly detection 
-* frontend
-* database (not important for now)
+|      Folder:       | Framework: |
+|:------------------:|-----------:|
+|     `backend`      |     Django |
+| `anomalydetection` |     Django |
+|     `frontend`     |     Vue.js |
+
+For now, we will focus solely on Django.
+
+Both of our Django projects follow the same layout below. 
 
 ## Django Directory Layout
 ```
@@ -24,8 +27,7 @@ Our project consist of multiple technologies:
 ├───[app1]
 └───[app2] # et cetera.
 ```
-As you can see, the projectroot and the project name is same. It's important we're consistent this project, 
-because we got 2 Django projects. 
+As you can see, the projectroot and the project name is same.
 
 ## Style Guide
 For this project we follow the [PEP8 guidelines](https://www.python.org/dev/peps/pep-0008/).

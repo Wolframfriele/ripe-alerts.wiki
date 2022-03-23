@@ -29,7 +29,7 @@ Both of our Django projects follow the same layout below.
 ```
 As you can see, the projectroot and the project name is same. This is based of the usual Django workflow, i.e. the file output when creating a default Django project.
 
-Next, is our Style Guide, for this project we follow the [PEP8 guidelines](https://www.python.org/dev/peps/pep-0008/).
+Next is our Style Guide, for this project we follow the [PEP8 guidelines](https://www.python.org/dev/peps/pep-0008/).
 ## Style Guide
 
 | Type         | Name               | 
@@ -45,22 +45,22 @@ Last but not least, in case you got lost and want to find a specific type of cod
 ## Project Folder Summary
 ```
 ripe-alerts
-├───anomalydetection <- Django Projectroot directory of 'anomalydetection'
-│   ├───anomalydetection  <- Django 'main' folder of 'anomalydetection'
-│   └───simple_alert <- 'alert' app
-│       └───detection_methods <- A folder containing all different kinds of detection method classes in order to find anomalies. 
-├───backend <- Django Projectroot directory of 'backend'
-│   ├───api <- 'Django-Ninja' app containing all routes of our API and the Swagger-UI
-│   ├───backend  <- Django 'main' folder of 'backend'
-│   ├───database <- All models for storing data in the database tables.
-│   ├───feedback <- 'Feedback system' app
-│   └───notifications <- 'Notification platform' app         
-├───data <- Folder used by Docker to save data
-├───frontend <- Projectroot directory of Vue.js
-│   ├───public <- static assets 
-│   └───src
-│       ├───components <- Vue.js components, think of HTML elements
-│       ├───router <- All url routes of the web server.
-│       ├───styles <- Binding HTML classes (mostly css)
-│       └───views <- All web pages can be found here
+├───anomalydetection                       <- Django Projectroot directory of 'anomalydetection'
+│   ├───anomalydetection                   <- Django 'main' folder of 'anomalydetection'
+│   └───simple_alert                       <- 'alert' app
+│       └───detection_methods              <- A folder containing all different kinds of detection method classes in order to find anomalies. 
+├───backend                                <- Django Projectroot directory of 'backend'
+│   ├───api                                <- 'Django-Ninja' app containing all routes of our API and the Swagger-UI
+│   ├───backend                            <- Django 'main' folder of 'backend'
+│   ├───database                           <- All models for storing data in the database tables.
+│   ├───feedback                           <- 'Feedback system' app
+│   └───notifications                      <- 'Notification platform' app         
+├───data                                   <- Folder used by Docker to save data
+├───frontend                               <- Projectroot directory of Vue.js
+│   ├───public                             <- static assets 
+│   └───src                                <- source folder Vue.js
+│       ├───components                     <- Vue.js components, think of HTML elements
+│       ├───router                         <- All url routes of the web server.
+│       ├───styles                         <- Binding HTML classes (mostly css)
+│       └───views                          <- All web pages can be found here
 ```

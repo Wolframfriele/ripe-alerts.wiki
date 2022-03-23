@@ -50,13 +50,16 @@ ripe-alerts
 │   └───simple_alert          <- 'alert' app
 │       └───detection_methods <- A folder containing all different kinds of detection 
 │                                method classes in order to find anomalies. 
+│
 ├───backend                   <- Django Projectroot directory of 'backend'
 │   ├───api                   <- 'Django-Ninja' app containing all routes of our API and the Swagger-UI
 │   ├───backend               <- Django 'main' folder of 'backend'
 │   ├───database              <- All models for storing data in the database tables.
 │   ├───feedback              <- 'Feedback system' app
 │   └───notifications         <- 'Notification platform' app         
+│
 ├───data                      <- Folder used by Docker to save data
+│
 └───frontend                  <- Projectroot directory of Vue.js
     ├───public                <- static assets 
     └───src                   <- source folder Vue.js

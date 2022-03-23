@@ -46,25 +46,25 @@ Last but not least, in case you got lost and want to find a specific type of cod
 ```
 ripe-alerts
 ├───anomalydetection          <- Django Projectroot directory of 'anomalydetection'
-│   ├───anomalydetection      <- Django 'main' folder of 'anomalydetection'
+│   ├───anomalydetection      <- Django main folder
 │   └───simple_alert          <- 'alert' app
 │       └───detection_methods <- A folder containing all different kinds of detection 
 │                                method classes in order to find anomalies. 
 │
 ├───backend                   <- Django Projectroot directory of 'backend'
-│   ├───api                   <- 'Django-Ninja' app containing all routes of our API and the Swagger-UI
-│   ├───backend               <- Django 'main' folder of 'backend'
-│   ├───database              <- All models for storing data in the database tables.
-│   ├───feedback              <- 'Feedback system' app
-│   └───notifications         <- 'Notification platform' app         
+│   ├───api                   <- 'Django-Ninja' app containing all endpoints of our API and the Swagger-UI
+│   ├───backend               <- Django main folder
+│   ├───database              <- 'database' app for storing data in the database tables.
+│   ├───feedback              <- 'feedback' app for our feedback system
+│   └───notifications         <- 'notifications' app for our notification platform         
 │
-├───data                      <- Folder used by Docker to save data
+├───data                      <- Folder used by Docker-PostgreSQL to save data in the database
 │
 └───frontend                  <- Projectroot directory of Vue.js
     ├───public                <- static assets 
     └───src                   <- source folder Vue.js
-        ├───components        <- Vue.js components, think of HTML elements
+        ├───components        <- Vue.js components, think of HTML elements.
         ├───router            <- All url routes of the web server.
         ├───styles            <- Binding HTML classes (mostly css)
-        └───views             <- All web pages can be found here
+        └───views             <- All web pages can be found here.
 ```

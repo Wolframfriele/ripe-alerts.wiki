@@ -3,8 +3,7 @@
 
 The original question from RIPE was: _How can we provide Anchor hosts with more value?_ A team from the Hogeschool Utrecht was tasked with finding an answer. After a research phase that consisted of surveys with Anchor Hosts, and conversations with Emile Aben (RIPE Stakeholder), the scope for the project was determined. The project goal is to build an open-source monitoring framework that utilizes RIPE Atlas data, with a focus on finding errors in neighboring networks.
 
-The project vision is:
-
+The project vision:
 _Help the people who make the internet run smoothly, by finding problems that require their attention._
 
 ## Project Scope

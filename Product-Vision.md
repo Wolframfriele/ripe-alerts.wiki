@@ -7,7 +7,7 @@ _Help the people who make the internet run smoothly, by finding problems that re
 
 RIPE alerts makes it possible to monitor neighboring networks from Anchor hosts. Currently there are plenty of monitoring tools available to gain insight into your own network, but &quot;seeing&quot; beyond the boundaries of your network is difficult. Large networks often have contracts with neighboring networks about up-time, so it is important to have ways of monitoring performance of those networks. The RIPE alerts framework will be open source and can be run in the data centers on hardware from Anchor hosts. The aim is to use existing measurement data (anchoring measurements) for monitoring, if this is successful we can introduce custom measurements (created by users), but this is beyond the current scope of the project.
 
-# Overall Description
+## Overall Description
 
 RIPE Atlas is a global network of sensors that allow continues measurement of the internet. There are two types of sensors, Probes and Anchors. The last type is more stable and is sponsored by owners of vast network hubs and data centers. RIPE NCC wants to offer more value to RIPE Atlas Anchor hosts, to make sponsorship more attractive.
 

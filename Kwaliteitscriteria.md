@@ -1,5 +1,3 @@
-# Kwaliteitscriteria
-
 Hier volgen de algemene kwaliteitscriteria voor de applicatie, dit is een document dat wordt geüpdatet als er nieuwe informatie beschikbaar is. De criteria zijn onderverdeeld volgens de categorieen van het ISO 25010 model [1]. Momenteel is voor deze criteria nog geen test strategie, maar dit zouden we kunnen uitwerken.
 
 **Functional Completeness**
@@ -50,30 +48,18 @@ Hier hebben we geen criteria, aangezien dit meer op de functionele criteria / ac
 
 - Installing the application can be done by cloning from github, and running docker-compose build followed by docker-compose up.
 
-# References
+## References
 
 [1] International Organization For Standardization, &quot;Iso/Iec 25010,&quot; _Software Process: Improvement and Practice_, 2011.
-
 [2] &quot;Average Page Load Times for 2020 - Are you faster? - MachMetrics Speed Blog.&quot; [https://www.machmetrics.com/speed-blog/average-page-load-times-for-2020/](https://www.machmetrics.com/speed-blog/average-page-load-times-for-2020/) (accessed Dec. 02, 2020).
-
 [3] &quot;Truly thrifty cloud hosting - Hetzner Online GmbH.&quot; [https://www.hetzner.com/cloud](https://www.hetzner.com/cloud) (accessed Mar. 26, 2022).
-
 [4] &quot;PEP 8 -- Style Guide for Python Code | [Python.org](http://Python.org/).&quot; [https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/) (accessed May 10, 2021).
-
 [5] &quot;Best Practices for a Django Working Directory Structure | Delft Stack.&quot; [https://www.delftstack.com/howto/django/django-project-structure/](https://www.delftstack.com/howto/django/django-project-structure/) (accessed Mar. 26, 2022).
-
 [6] &quot;Restful API - Restful API.&quot; [https://restfulapi.io/](https://restfulapi.io/) (accessed Mar. 26, 2022).
-
 [7] &quot;Google Testing Blog: Code Coverage Best Practices.&quot; [https://testing.googleblog.com/2020/08/code-coverage-best-practices.html](https://testing.googleblog.com/2020/08/code-coverage-best-practices.html) (accessed Mar. 26, 2022).
-
 [8] &quot;Style Guide — Vue.js.&quot; [https://vuejs.org/v2/style-guide/](https://vuejs.org/v2/style-guide/) (accessed Dec. 02, 2020).
-
 [9] &quot;Introduction | eslint-plugin-vue.&quot; [https://eslint.vuejs.org/](https://eslint.vuejs.org/) (accessed Dec. 02, 2020).
-
 [10] &quot;Authentication - Django REST framework.&quot; [https://www.django-rest-framework.org/api-guide/authentication/](https://www.django-rest-framework.org/api-guide/authentication/) (accessed Mar. 26, 2022).
-
 [11] &quot;NIST Password Guidelines and Best Practices for 2020.&quot; [https://auth0.com/blog/dont-pass-on-the-new-nist-password-guidelines/](https://auth0.com/blog/dont-pass-on-the-new-nist-password-guidelines/) (accessed Mar. 26, 2022).
-
 [12] &quot;Openplanet - Tutorial: Writing plugins.&quot; [https://openplanet.dev/docs/tutorials/writing-plugins](https://openplanet.dev/docs/tutorials/writing-plugins) (accessed Mar. 26, 2022).
-
 [13] P. Hammant, &quot;Trunk Based Developent: Introduction.&quot; [https://trunkbaseddevelopment.com/](https://trunkbaseddevelopment.com/) (accessed Jan. 12, 2022).

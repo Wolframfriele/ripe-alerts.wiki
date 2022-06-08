@@ -20,23 +20,20 @@ Installation:
 ## Quick Example:
 
 
+```python
+class MyCustomDetectionMethd(DetectionMethod):
+    
+    def on_result_response(self, data: dict):
+        print(len(data.keys()))
+        pass
 
-`class EntryPointDelay(DetectionMethod):`
-    `"""`
-    `This Detection Method (algorithm) has not been finished. However, all methods work as supposed to.`
-    `"""`
+    def on_startup_event(self):
+        pass
 
-    `def on_result_response(self, data: dict):`
-        `print(len(data.keys()))`
-        `pass`
-
-    `def on_startup_event(self):`
-        `pass`
-
-    `@property`
-    `def get_measurement_type(self) -> MeasurementType:`
-        `return MeasurementType.TRACEROUTE`
-
+    @property
+    def get_measurement_type(self) -> MeasurementType:
+        return MeasurementType.TRACEROUTE
+```
 
     
 Don't forget to register the detection method. Open /anomaly_detection_reworked/apps.py

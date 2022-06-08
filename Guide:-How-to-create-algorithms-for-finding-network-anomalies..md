@@ -17,10 +17,10 @@ Installation:
 
 **Step 4:** Copy 'backend/anomaly_detection_reworked/detection_methods'.
 
-Quick Example:
+## Quick Example:
 
 
-`
+
 class RouteChange(DetectionMethod):
     def on_result_response(self, data: dict):
         pass

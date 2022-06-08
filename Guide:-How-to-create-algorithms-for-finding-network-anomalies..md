@@ -21,16 +21,21 @@ Installation:
 
 
 
-class RouteChange(DetectionMethod):
-    def on_result_response(self, data: dict):
-        pass
+`class EntryPointDelay(DetectionMethod):`
+    `"""`
+    `This Detection Method (algorithm) has not been finished. However, all methods work as supposed to.`
+    `"""`
 
-    def on_startup_event(self):
-        pass
+    `def on_result_response(self, data: dict):`
+        `print(len(data.keys()))`
+        `pass`
 
-    @property
-    def get_measurement_type(self) -> MeasurementType:
-        return MeasurementType.TRACEROUTE
+    `def on_startup_event(self):`
+        `pass`
+
+    `@property`
+    `def get_measurement_type(self) -> MeasurementType:`
+        `return MeasurementType.TRACEROUTE`
 
 
     

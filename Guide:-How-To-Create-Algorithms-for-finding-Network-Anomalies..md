@@ -21,7 +21,7 @@ Installation:
 
 
 ```python
-class MyCustomDetectionMethd(DetectionMethod):
+class MyCustomDetectionMethod(DetectionMethod):
     
     def on_result_response(self, data: dict):
         print(len(data.keys()))
@@ -35,11 +35,14 @@ class MyCustomDetectionMethd(DetectionMethod):
         return MeasurementType.TRACEROUTE
 ```
 
-    
-Don't forget to register the detection method. Open /anomaly_detection_reworked/apps.py
+Don't forget to register the detection method. 'Open /anomaly_detection_reworked/apps.py'
 
-`from anomaly_detection_reworked.detection_methods.route_change import RouteChange
-
-anomaly_detection = AnomalyDetection()
+```bash
+from anomaly_detection_reworked.detection_methods.route_change import RouteChange
 anomaly_detection.add_detection_method(EntryPointDelay())
-`
+```
+
+    
+
+
+

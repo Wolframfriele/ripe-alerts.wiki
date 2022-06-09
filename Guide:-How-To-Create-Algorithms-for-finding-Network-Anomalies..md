@@ -27,7 +27,7 @@ class MyCustomDetectionMethod(DetectionMethod):
 
     def on_startup_event(self):
         """ Method that will be called once the detection method has been loaded."""
-        pass
+        print("Hello world!")
 
     @property
     def get_measurement_type(self) -> MeasurementType:
@@ -35,17 +35,29 @@ class MyCustomDetectionMethod(DetectionMethod):
         return MeasurementType.TRACEROUTE
 ```
 
-Don't forget to register the detection method. Open '/anomaly_detection_reworked/apps.py'
+Don't forget to register the detection method. Open ```/anomaly_detection_reworked/apps.py``` and add the following code.
 
 ```python
 from anomaly_detection_reworked.detection_methods.mycustomdetectionmethod import MyCustomDetectionMethod
 anomaly_detection.add_detection_method(MyCustomDetectionMethod())
 ```
 
-    
+Now, run it as usual:
+```bash
+docker-compose up
+```
 
-**Step 3:** Open 'backend/anomaly_detection_reworked/detection_methods'.
+You will the Terminal output:
+```bash
+Started Anomaly Detection!
+Hello World
+Successfully connected to the RIPE Atlas Streaming API.
+Watching for file changes with StatReloader
+Performing system checks...
 
-**Step 4:** Copy 'backend/anomaly_detection_reworked/detection_methods'.
-
-
+System check identified no issues (0 silenced).
+June 09, 2022 - 07:55:26
+Django version 3.2.9, using settings 'backend.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+```

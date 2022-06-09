@@ -20,6 +20,9 @@ Create a class, preferably inside the package 'anomaly_detection_reworked/detect
 
 in ``mycustomdetectionmethod.py``
 ```python
+from anomaly_detection_reworked.detection_method import DetectionMethod
+from anomaly_detection_reworked.measurement_type import MeasurementType
+
 class MyCustomDetectionMethod(DetectionMethod):
     
     def on_result_response(self, data: dict):

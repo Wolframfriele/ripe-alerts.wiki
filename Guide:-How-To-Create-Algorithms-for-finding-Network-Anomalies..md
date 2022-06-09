@@ -35,7 +35,9 @@ class MyCustomDetectionMethod(DetectionMethod):
         return MeasurementType.TRACEROUTE
 ```
 
-Don't forget to register the detection method. Open ```/anomaly_detection_reworked/apps.py``` and add the following code.
+Don't forget to register the detection method. 
+
+Open ```/anomaly_detection_reworked/apps.py``` and add the following code.
 
 ```python
 from anomaly_detection_reworked.detection_methods.mycustomdetectionmethod import MyCustomDetectionMethod
@@ -61,3 +63,12 @@ Django version 3.2.9, using settings 'backend.settings'
 Starting development server at http://127.0.0.1:8000/
 Quit the server with CONTROL-C.
 ```
+
+## Troubleshooting:
+If for some reason, the Terminal output prints: 
+``Start-up canceled. At least one measurement ID is required to start up the Streaming API.
+``
+
+Make sure to select an Autonomous System Number! 
+Open your browser at [http://localhost:8080/.](http://localhost:8080/.)
+Select Settings -> enter an ASN.

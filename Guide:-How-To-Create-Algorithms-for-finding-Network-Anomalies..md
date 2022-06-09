@@ -33,11 +33,11 @@ class MyCustomDetectionMethod(DetectionMethod):
 
     @property
     def get_measurement_type(self) -> MeasurementType:
-        """ Property which will be used to select corresponding Measurement IDs. """
+        """ Enum Property which will be used to select corresponding Measurement IDs. """
         return MeasurementType.TRACEROUTE
 ```
 
-Don't forget to register the detection method. 
+Don't forget to register the detection method! 
 
 Open ```/anomaly_detection_reworked/apps.py``` and add the following code.
 

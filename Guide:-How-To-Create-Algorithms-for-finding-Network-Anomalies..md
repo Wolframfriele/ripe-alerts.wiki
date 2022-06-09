@@ -75,3 +75,5 @@ Make sure to select an Autonomous System Number!
 
 Open your browser at [http://localhost:8080/.](http://localhost:8080/.)
 Select Settings -> enter an ASN.
+
+Restart the Docker Container!

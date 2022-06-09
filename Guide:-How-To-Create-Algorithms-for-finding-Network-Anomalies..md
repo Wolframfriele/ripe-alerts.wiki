@@ -2,7 +2,9 @@
 In this guide, I will explain to you to code your own algorithms to find network anomalies. 
 I will use the word 'detection method' from now on instead of algorithm, because it's more precise. 
 
-Currently, we use the RIPE Atlas Streaming API in our project as base for our data. If you have never heard of it, 
+Currently, we use the RIPE Atlas Streaming API in our project as base for our data. 
+
+If you have never heard of it, 
 you can check it out [here](https://beta-docs.atlas.ripe.net/apis/measurement-results/result-streaming.html).
  
 Lets, start shall we?
